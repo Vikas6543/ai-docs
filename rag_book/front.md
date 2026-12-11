@@ -1,8 +1,8 @@
 # Preface
 
-Large language models changed what software can do almost overnight. They can write, summarize, translate, reason over text and hold a conversation. Yet anyone who has tried to use them for real work quickly runs into the same wall: the model does not know about *your* documents, *your* products, *your* policies, or anything that happened after its training data was collected. Worse, when it does not know, it often answers confidently anyway.
+Large language models changed what software can do almost overnight. They can write, summarize, translate, reason over text and hold a conversation. Yet anyone who has tried to use them for real work quickly runs into the same wall: the model does not know about _your_ documents, _your_ products, _your_ policies, or anything that happened after its training data was collected. Worse, when it does not know, it often answers confidently anyway...
 
-Retrieval-Augmented Generation, or RAG, is the most widely used answer to that problem. Instead of hoping the model memorized the right facts, a RAG system *looks them up* at question time and hands the relevant passages to the model as context. The idea is simple. Building a RAG system that is accurate, fast, secure and trustworthy is not, and that gap is what this book is about.
+Retrieval-Augmented Generation, or RAG, is the most widely used answer to that problem. Instead of hoping the model memorized the right facts, a RAG system _looks them up_ at question time and hands the relevant passages to the model as context. The idea is simple. Building a RAG system that is accurate, fast, secure and trustworthy is not, and that gap is what this book is about.
 
 We use LangChain, LangGraph and LangSmith throughout because together they form the most complete open-source toolkit for this job: hundreds of document loaders, every major embedding model and vector database, a composable expression language for pipelines, a graph runtime for agentic workflows, and first-class tracing and evaluation. The concepts, however, are universal. Once you understand why chunk size matters, how hybrid search and reranking improve recall, or how a self-correcting graph catches hallucinations, you can apply those ideas with any framework.
 
@@ -24,14 +24,14 @@ The examples target LangChain 1.x and LangGraph 1.x, the stable releases that re
 
 The book is organized into five parts that take you from first principles to production systems, followed by reference appendices.
 
-| Part | Chapters | Focus |
-|---|---|---|
-| I - Foundations | 1-4 | LLMs, why RAG, setup, LangChain core concepts |
-| II - Building Blocks | 5-10 | Loaders, chunking, embeddings, vector stores, retrievers, first app |
-| III - Intermediate RAG | 11-14 | Prompting, conversation, advanced retrieval, routing |
-| IV - Advanced RAG | 15-19 | Agentic RAG, self-correction, GraphRAG, multimodal, evaluation |
-| V - Production | 20-22 | Performance, deployment, security, capstone project |
-| Appendices | A-D | Cheat sheet, glossary, troubleshooting, further learning |
+| Part                   | Chapters | Focus                                                               |
+| ---------------------- | -------- | ------------------------------------------------------------------- |
+| I - Foundations        | 1-4      | LLMs, why RAG, setup, LangChain core concepts                       |
+| II - Building Blocks   | 5-10     | Loaders, chunking, embeddings, vector stores, retrievers, first app |
+| III - Intermediate RAG | 11-14    | Prompting, conversation, advanced retrieval, routing                |
+| IV - Advanced RAG      | 15-19    | Agentic RAG, self-correction, GraphRAG, multimodal, evaluation      |
+| V - Production         | 20-22    | Performance, deployment, security, capstone project                 |
+| Appendices             | A-D      | Cheat sheet, glossary, troubleshooting, further learning            |
 
 ### Suggested learning paths
 
